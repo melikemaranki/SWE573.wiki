@@ -1,1 +1,0 @@
-### Summary of things I've learnt about Git will be displayed on this page.
