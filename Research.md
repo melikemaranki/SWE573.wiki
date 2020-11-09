@@ -33,7 +33,6 @@ git branch -M main
 git push -u origin main
 …or import code from another repository
 
-
 git log shows info about existing commits
 git show displays info about given commit
 
@@ -79,7 +78,7 @@ So the first step to getting any files committed to the repository is to add the
 The Period .
 The period refers to the current directory and can be used as a shortcut to refer to all files and directories (including all nested files and directories!).
 $ git add css/app.css js/app.js
-# would become
+would become
 $ git add .
 The git add command is used to move files from the Working Directory to the Staging Index.
 $ git add <file1> <file2> … <fileN>
