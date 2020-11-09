@@ -14,12 +14,11 @@ When a commit is made only the changes that are in staging index are saved.
 When a commit is made git creates an id for it which is a SHA secure has algorithm
 
 
-
-Heads up! We'll be using the following terminal commands in this lesson:
-    • ls - used to list files and directories
-    • mkdir - used to create a new directory
-    • cd - used to change directories
-    • rm - used to remove files and directories
+Terminal commands cheat sheet;
+    1.  ls - used to list files and directories
+1.     mkdir - used to create a new directory
+1.      cd - used to change directories
+1.      rm - used to remove files and directories
 We'll also be using the idea of the current working directory, the directory that your shell is "looking at" right now. Using cd changes your working directory, and using ls (by itself) lists the files in the working directory. If you lose track of what your shell's working directory is, you can print its name with the pwd command (which stands for "print working directory").
 
 git clone https://github.com/udacity/course-git-blog-project
