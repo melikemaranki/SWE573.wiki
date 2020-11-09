@@ -50,9 +50,9 @@ The git log command has a flag that can be used to display the actual changes 
 git shows changes by line so if a line is change its first version shown as deleted in red new version is shown as added green.
 That's right! git log -p -w will show the patch information, but will not highlight lines where only whitespace changes have occurred.
 git log
-    • git log --oneline
-    • git log --stat
-    • git log -p
+   *   git log --oneline
+*     git log --stat
+*     git log -p
 
 But did you know, you can supply the SHA of a commit as the final argument for all of these commands? For example:
 $ git log -p fdf5493
