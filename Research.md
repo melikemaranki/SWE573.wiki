@@ -1,12 +1,13 @@
 Research topics or learning tasks will be explained under this title.
 
 Git is one of the most popular version control systems.
-There are two types centralized , distributed
-Git is distributed which you can take a local copy of the project
-Github is the service that hosts git projects. To use git you dont have to work with github.
-VCS -  VERSİON CONTROL SYSTEM İS THE SAME AS SCM SOuRCE CODE MANAGER
-commit is a snaphot of the project.
-Repo or repository consists of commits
+VCS -  VERSİON CONTROL SYSTEM is the same as SCM - SOURCE CODE MANAGER
+There are two types of VCS - centralized , distributed
+Git is a distributed VCS - you can take a local copy of the project
+Github is the service that hosts git projects. To use git you don't have to work with github.
+
+Commit is a snaphot of the project.
+Repo or repository consists of commits.
 working directory – staging index – repository
 you move the files to be committed to staging index from wd. Then when you commit them they are moved to the repository
 git knows what file is new or changed.
@@ -22,11 +23,11 @@ $ git clone <path-to-repository-to-clone>
 echo "# deneme" >> README.md
 git init
 git add README.md
-git commit -m "first commit"
+git commit -m "first commit" 
 git branch -M main
 git remote add origin https://github.com/melikemaranki/deneme.git
 git push -u origin main
-                git 
+                
 …or push an existing repository from the command line
 git remote add origin https://github.com/melikemaranki/deneme.git
 git branch -M main
@@ -37,9 +38,9 @@ git log shows info about existing commits
 git show displays info about given commit
 
 colon at the end of the log means there are more lines to displays
-to scroll down, press down arrow ↓ to move down one line at a time or pg dn key
-to scroll up, press up arrow ↑ to move _up_ one line at a time or pd up key (to move more than single line)
-    • press q to quit out of the log (returns to the regular command prompt)
+* to scroll down, press down arrow ↓ to move down one line at a time or pg dn key
+* to scroll up, press up arrow ↑ to move _up_ one line at a time or pd up key (to move more than single line)
+* press q to quit out of the log (returns to the regular command prompt)
 
 so we don't really need to see the entire SHA. We could get by perfectly fine with knowing just the first 6-8 characters. Wouldn't it be great if we could save some space and show just the first 5 or so characters of the SHA?
 git log --oneline
@@ -48,7 +49,7 @@ git log --stat
 Stat flag abr for statistics shows number of line insertions and deletions namely statistic in a commit
 The git log command has a flag that can be used to display the actual changes made to a file. The flag is --patch which can be shortened to just -p:
 git shows changes by line so if a line is change its first version shown as deleted in red new version is shown as added green.
-That's right! git log -p -w will show the patch information, but will not highlight lines where only whitespace changes have occurred.
+'git log -p -w' will show the patch information, but will not highlight lines where only whitespace changes have occurred.
 git log
    *   git log --oneline
 *     git log --stat
