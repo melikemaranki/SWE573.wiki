@@ -1,5 +1,6 @@
 These are examples of public tweets queried using the code below. Filtering and aggregation will be added to the code.
-'''
+
+> 
 Batuhan yine süper bir başarı elde etmiş 🚀 Çoook tebrikler @isidentical 👏 🎉
 
 Python meraklılarından Batuhan'ı takip… https://t.co/klNNA0PSBP
@@ -25,6 +26,8 @@ Bu arada The Americans'ı da her fırsatta tavsiye etmeye devam ediyorum.
 
 Ne kadar iyi olduğunu şöyle açıklayayım: B… https://t.co/1IPOJYrbEH
 Dizi önerisi: Counterpart
+> 
+
 ```
 # Pass OAuth details to tweepy's OAuth handler
 auth = tweepy.OAuthHandler(consumer_key, consumer_secret)
