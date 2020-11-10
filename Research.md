@@ -60,20 +60,17 @@ By supplying a SHA, the git log -p command will start at that commit
 Keep in mind that it will also show all of the commits that were made prior to the supplied SHA.
 The other command that shows a specific commit is git show:
 However, git show can be combined with most of the other flags we've looked at:
-    • --stat - to show the how many files were changed and the number of lines that were added/removed
-    • -p or --patch - this the default, but if --stat is used, the patch won't display, so pass -p to add it again
-    • -w - to ignore changes to whitespace
+*      --stat - to show the how many files were changed and the number of lines that were added/removed
+*      -p or --patch - this the default, but if --stat is used, the patch won't display, so pass -p to add it again
+*      -w - to ignore changes to whitespace
 
 
-Let's do a quick review of what's going on and what we're about to do:
-    • we have some new files that we want Git to start tracking
-    • for Git to track a file, it needs to be committed to the repository
-    • for a file to be committed, it needs to be in the Staging Index
-    • the git add command is used to move files from the Working Directory to the Staging Index
-    • there are currently three, untracked files in the Working Directory
-      index.html
-        ◦ app.css in the css directory
-        ◦ app.js in the js directory
+Let's do a quick review:
+*     we have some new files that we want Git to start tracking
+*     for Git to track a file, it needs to be committed to the repository
+*     for a file to be committed, it needs to be in the Staging Index
+*     the git add command is used to move files from the Working Directory to the Staging Index
+  
 So the first step to getting any files committed to the repository is to add them from the Working Directory to the Staging Index. We will be using the git add command to move all three of these files to the Staging Index.
 The Period .
 The period refers to the current directory and can be used as a shortcut to refer to all files and directories (including all nested files and directories!).
