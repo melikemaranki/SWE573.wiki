@@ -1,5 +1,5 @@
 Code below is used for querying data. However there are bugs which need to be resolved.
-<code>
+```
 # Import package
 import json
 import tweepy
@@ -62,4 +62,4 @@ tweets_file.close()
 
 # Print the keys of the first tweet dict
 print(tweets_data)
-</code>
+```
