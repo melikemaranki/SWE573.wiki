@@ -1,6 +1,6 @@
-`Code below is used for querying data. However there are bugs which need to be resolved.
+`Code below is used for querying data. However there are bugs which need to be resolved.`
 # Import package
-import json
+`import json`
 import tweepy
 
 # Store OAuth authentication credentials in relevant variables
@@ -60,4 +60,4 @@ for line in tweets_file:
 tweets_file.close()
 
 # Print the keys of the first tweet dict
-print(tweets_data)`
+print(tweets_data)
