@@ -1,65 +1,37 @@
-Code below is used for querying data. However there are bugs which need to be resolved.
+These are examples of public tweets queried using the code below. Filtering and aggregation will be added to the code.
+'''
+Batuhan yine süper bir başarı elde etmiş 🚀 Çoook tebrikler @isidentical 👏 🎉
+
+Python meraklılarından Batuhan'ı takip… https://t.co/klNNA0PSBP
+Bu stratejinin yan etkisi, tüm Trump iktidarı boyunca olduğu gibi ülkenin kurumlarının zayıflaması. Artık hiçbir şe… https://t.co/HbQUzUk6nf
+Bugün açıklanan işgücü istatiklerine yönelik görüşlerimi toparladığım bir yazı....
+Yeni Veriler İşsizliğin Önemli B… https://t.co/rySAEXNbyL
+Nerede bu millet kimsenin sesi çıkmıyor.
+
+Herkes karda heralde yazan eden yok 😀
+179 arrests spread across six countries.
+500 kilograms of drugs seized.
+$6.5 million in cash and cryptocurrency con… https://t.co/uwFSbulMjK
+ABD seçimi için yıldırım yorum: 
+
+"Hile" retoriği ile açılan davalar arasında dev fark var. Maksat tabana gaz ve de… https://t.co/8b5wzjHY60
+RT @ankahabera: Ünye'de köylüler, maden arama sondajı yapan ekiplerin köyden ayrılışının ardından bölgeye giderek inceleme yaptılar. Nazım…
+Vallahi..uzun zamandır takip ediyorum. @disk_arastirma istihdam ve yoksulluk istatiklerine yönelik en doğru bilgile… https://t.co/C8xC9h5oZn
+RT @disk_arastirma: 4- İstihdamda düşüş devam ediyor!
+İstihdam edilenlerin sayısı son 1 yılda 975 bin azaldı. https://t.co/vdm4AsOqbZ
+RT @AS_Akat: Esas bakılması gereken gösterge: tarım-dışı özel sektör istihdamı (mevsim etkisi arındırılmış). Ağustos 2018'de 19.3 milyon; A…
+Ve "hangisi daha iyi" yerine "hangisinden daha çok zevk aldın" deseniz, pek düşünmeden The Americans derdim. Yavaş… https://t.co/JzFqiCwAuj
+Bu arada The Americans'ı da her fırsatta tavsiye etmeye devam ediyorum.
+
+Ne kadar iyi olduğunu şöyle açıklayayım: B… https://t.co/1IPOJYrbEH
+Dizi önerisi: Counterpart
 ```
-# Import package
-import json
-import tweepy
-
-# Store OAuth authentication credentials in relevant variables
-access_token = "****"
-access_token_secret = "****"
-consumer_key = "****"
-consumer_secret = "****"
-
 # Pass OAuth details to tweepy's OAuth handler
 auth = tweepy.OAuthHandler(consumer_key, consumer_secret)
 auth.set_access_token(access_token, access_token_secret)
 
+api = tweepy.API(auth)
 
-class MyStreamListener(tweepy.StreamListener):
- def __init__(self, api=None):
-  super(MyStreamListener, self).__init__()
-  self.num_tweets = 0
-  self.file = open("tweets.txt", "w")
-def on_status(self, status):
- tweet_list = []
- tweet = status._json
- self.file.write(json.dumps(tweet) + '\\n')
- tweet_list.append(status)
- self.num_tweets += 1
- if self.num_tweets < 100:
-  return True
- else:
-  return False
- self.file.close()
-
-# Initialize Stream listener
-l = MyStreamListener()
-
-# Create your Stream object with authentication
-stream = tweepy.Stream(auth, l)
-
-# Filter Twitter Streams to capture data by the keywords:
-stream.filter(track=['clinton', 'trump', 'sanders', 'cruz'])
-
-# Import package
-
-# String of path to file: tweets_data_path
-tweets_data_path = 'tweets.txt'
-
-# Initialize empty list to store tweets: tweets_data
-tweets_data = []
-
-# Open connection to file
-tweets_file = open(tweets_data_path, "r")
-
-# Read in tweets and store in list: tweets_data
-for line in tweets_file:
-    tweet = json.loads(line)
-    tweets_data.append(tweet)
-
-# Close connection to file
-tweets_file.close()
-
-# Print the keys of the first tweet dict
-print(tweets_data)
-```
+public_tweets = api.home_timeline()
+for tweet in public_tweets:
+ print(tweet.text)
