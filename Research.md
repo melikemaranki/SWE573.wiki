@@ -11,17 +11,9 @@ working directory – staging index – repository
 you move the files to be committed to staging index from wd. Then when you commit them they are moved to the repository
 git knows what file is new or changed.
 When a commit is made only the changes that are in staging index are saved.
-When a commit is made git creates an id for it which is a SHA secure has algorithm
+When a commit is made git creates an id for it which is a SHA (secure hash algorithm).
 
-
-
-Heads up! We'll be using the following terminal commands in this lesson:
-    • ls - used to list files and directories
-    • mkdir - used to create a new directory
-    • cd - used to change directories
-    • rm - used to remove files and directories
-We'll also be using the idea of the current working directory, the directory that your shell is "looking at" right now. Using cd changes your working directory, and using ls (by itself) lists the files in the working directory. If you lose track of what your shell's working directory is, you can print its name with the pwd command (which stands for "print working directory").
-
+### Cloning a repository
 git clone https://github.com/udacity/course-git-blog-project
 if you want to give another name to the target directory
 $ git clone https://github.com/libgit2/libgit2 mylibgit
@@ -41,21 +33,15 @@ git branch -M main
 git push -u origin main
 …or import code from another repository
 
-
 git log shows info about existing commits
 git show displays info about given commit
 
 colon at the end of the log means there are more lines to displays
-to scroll down, press
-        ◦ j or ↓ to move down one line at a time
-        ◦ d to move by half the page screen
-        ◦ f to move by a whole page screen
-    • to scroll up, press
-        ◦ k or ↑ to move _up_ one line at a time
-        ◦ u to move by half the page screen
-        ◦ b to move by a whole page screen
+to scroll down, press down arrow ↓ to move down one line at a time or pg dn key
+to scroll up, press up arrow ↑ to move _up_ one line at a time or pd up key (to move more than single line)
     • press q to quit out of the log (returns to the regular command prompt)
-page up page downso we don't really need to see the entire SHA. We could get by perfectly fine with knowing just the first 6-8 characters. Wouldn't it be great if we could save some space and show just the first 5 or so characters of the SHA?
+
+so we don't really need to see the entire SHA. We could get by perfectly fine with knowing just the first 6-8 characters. Wouldn't it be great if we could save some space and show just the first 5 or so characters of the SHA?
 git log --oneline
 The git log command has a flag that can be used to alter how it displays the repository's information. That flag is --oneline:
 git log --stat
@@ -64,9 +50,9 @@ The git log command has a flag that can be used to display the actual changes 
 git shows changes by line so if a line is change its first version shown as deleted in red new version is shown as added green.
 That's right! git log -p -w will show the patch information, but will not highlight lines where only whitespace changes have occurred.
 git log
-    • git log --oneline
-    • git log --stat
-    • git log -p
+   *   git log --oneline
+*     git log --stat
+*     git log -p
 
 But did you know, you can supply the SHA of a commit as the final argument for all of these commands? For example:
 $ git log -p fdf5493
@@ -92,7 +78,7 @@ So the first step to getting any files committed to the repository is to add the
 The Period .
 The period refers to the current directory and can be used as a shortcut to refer to all files and directories (including all nested files and directories!).
 $ git add css/app.css js/app.js
-# would become
+would become
 $ git add .
 The git add command is used to move files from the Working Directory to the Staging Index.
 $ git add <file1> <file2> … <fileN>
@@ -112,4 +98,11 @@ Globbing lets you use special characters to match patterns/characters. In the .
         ◦ a/b/c/z
 So if all of the 50 images are JPEG images in the "samples" folder, we could add the following line to .gitignore to have Git ignore all 50 images.
 
+Terminal commands cheat sheet;
+1.  ls - used to list files and directories
+1.  mkdir - used to create a new directory
+1.  cd - used to change directories
+1.   rm - used to remove files and directories
+
+We'll also be using the idea of the current working directory, the directory that your shell is "looking at" right now. Using cd changes your working directory, and using ls (by itself) lists the files in the working directory. If you lose track of what your shell's working directory is, you can print its name with the pwd command (which stands for "print working directory").
 Reference: https://www.udacity.com/course/version-control-with-git--ud123
