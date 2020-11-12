@@ -95,12 +95,18 @@ Globbing lets you use special characters to match patterns/characters. In the .
         ◦ a/b/z
         ◦ a/b/c/z
 So if all of the 50 images are JPEG images in the "samples" folder, we could add the following line to .gitignore to have Git ignore all 50 images.
-
-Terminal commands cheat sheet;
+# A collapsible section with markdown
+<details>
+  <summary>Click to expand!</summary>
+  
+  ## Heading
+ Terminal commands cheat sheet;
 1.  ls - used to list files and directories
 1.  mkdir - used to create a new directory
 1.  cd - used to change directories
 1.   rm - used to remove files and directories
 
-We'll also be using the idea of the current working directory, the directory that your shell is "looking at" right now. Using cd changes your working directory, and using ls (by itself) lists the files in the working directory. If you lose track of what your shell's working directory is, you can print its name with the pwd command (which stands for "print working directory").
+We'll also be using the idea of the current working directory, the directory that your shell is "looking at" right now. Using cd changes your working directory, and using ls (by itself) lists the files in the working directory. If you lose track of what your shell's working directory is, you can print its name with the pwd command (which stands for "print working directory").s
+</details>
+
 Reference: https://www.udacity.com/course/version-control-with-git--ud123
