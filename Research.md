@@ -97,10 +97,10 @@ Globbing lets you use special characters to match patterns/characters. In the .
 So if all of the 50 images are JPEG images in the "samples" folder, we could add the following line to .gitignore to have Git ignore all 50 images.
 # A collapsible section with markdown
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Terminal commands cheat sheet - Click to expand!</summary>
   
   ## Heading
- Terminal commands cheat sheet;
+ 
 1.  ls - used to list files and directories
 1.  mkdir - used to create a new directory
 1.  cd - used to change directories
