@@ -27,3 +27,4 @@ Index(['created_at', 'id', 'id_str', 'text', 'truncated', 'entities',
        'is_quote_status', 'retweet_count', 'favorite_count', 'favorited',
        'retweeted', 'lang'],
       dtype='object')
+https://towardsdatascience.com/how-to-access-twitters-api-using-tweepy-5a13a206683b
