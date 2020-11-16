@@ -15,27 +15,27 @@ When a commit is made only the changes that are in staging index are saved.
 When a commit is made git creates an id for it which is a SHA (secure hash algorithm).  
 
 ### Cloning a repository
-git clone https://github.com/udacity/course-git-blog-project
-if you want to give another name to the target directory
-$ git clone https://github.com/libgit2/libgit2 mylibgit
-$ git clone <path-to-repository-to-clone>
-…or create a new repository on the command line
-echo "# deneme" >> README.md
-git init
-git add README.md
-git commit -m "first commit" 
-git branch -M main
-git remote add origin https://github.com/melikemaranki/deneme.git
-git push -u origin main
+git clone https://github.com/udacity/course-git-blog-project  
+if you want to give another name to the target directory  
+$ git clone https://github.com/libgit2/libgit2 mylibgit  
+$ git clone <path-to-repository-to-clone>  
+…or create a new repository on the command line  
+echo "# deneme" >> README.md  
+git init  
+git add README.md  
+git commit -m "first commit"   
+git branch -M main  
+git remote add origin https://github.com/melikemaranki/deneme.git  
+git push -u origin main  
                 
-…or push an existing repository from the command line
-git remote add origin https://github.com/melikemaranki/deneme.git
-git branch -M main
-git push -u origin main
-…or import code from another repository
+…or push an existing repository from the command line  
+git remote add origin https://github.com/melikemaranki/deneme.git  
+git branch -M main  
+git push -u origin main  
+…or import code from another repository  
 
-git log shows info about existing commits
-git show displays info about given commit
+git log shows info about existing commits  
+git show displays info about given commit  
 
 colon at the end of the log means there are more lines to displays
 * to scroll down, press down arrow ↓ to move down one line at a time or pg dn key
