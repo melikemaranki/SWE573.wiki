@@ -1,18 +1,18 @@
 Research topics or learning tasks will be explained under this title.
 
-Git is one of the most popular version control systems.
-VCS -  VERSİON CONTROL SYSTEM is the same as SCM - SOURCE CODE MANAGER
-There are two types of VCS - centralized , distributed
-Git is a distributed VCS - you can take a local copy of the project
-Github is the service that hosts git projects. To use git you don't have to work with github.
+Git is one of the most popular version control systems.  
+VCS -  VERSİON CONTROL SYSTEM is the same as SCM - SOURCE CODE MANAGER  
+There are two types of VCS - centralized , distributed  
+Git is a distributed VCS - you can take a local copy of the project  
+Github is the service that hosts git projects. To use git you don't have to work with github.  
 
-Commit is a snaphot of the project.
-Repo or repository consists of commits.
-working directory – staging index – repository
-you move the files to be committed to staging index from wd. Then when you commit them they are moved to the repository
-git knows what file is new or changed.
-When a commit is made only the changes that are in staging index are saved.
-When a commit is made git creates an id for it which is a SHA (secure hash algorithm).
+Commit is a snaphot of the project.  
+Repo or repository consists of commits.  
+working directory – staging index – repository  
+you move the files to be committed to staging index from wd. Then when you commit them they are moved to the repository  
+git knows what file is new or changed.  
+When a commit is made only the changes that are in staging index are saved.  
+When a commit is made git creates an id for it which is a SHA (secure hash algorithm).  
 
 ### Cloning a repository
 git clone https://github.com/udacity/course-git-blog-project
