@@ -1,3 +1,4 @@
+v 1.0
 # Functional requirements
 Notes to self:  
 Getting rid of useless information if possible  
