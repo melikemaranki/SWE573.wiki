@@ -1,8 +1,8 @@
 Useful api methods:
-Search methods listed in the link below will be used.
-http://docs.tweepy.org/en/latest/api.html#search-methods
-API.search(q[, geocode][, lang][, locale][, result_type][, count][, until][, since_id][, max_id][, include_entities])
-Returns a collection of relevant Tweets matching a specified query.
+Search methods listed in the link below will be used.  
+http://docs.tweepy.org/en/latest/api.html#search-methods  
+API.search(q[, geocode][, lang][, locale][, result_type][, count][, until][, since_id][, max_id][, include_entities])  
+Returns a collection of relevant Tweets matching a specified query.  
 ```
 Parameters:	
 q – the search query string of 500 characters maximum, including operators. Queries may additionally be limited by complexity.
