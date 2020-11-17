@@ -13,6 +13,6 @@ v 1.0
 
 ### Glossary of Terms
 
-##Scenarios
+## Scenarios
 1. The application should be able to query info about whatever is searched.
 2. The application should have a login page for users.
