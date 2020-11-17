@@ -19,14 +19,14 @@ for tweet in search:
  print(tweet.text)
 ```
 The list of columns obtained from SearchResults object return by search method are;
-Index(['created_at', 'id', 'id_str', 'text', 'truncated', 'entities',
-       'metadata', 'source', 'in_reply_to_status_id',
-       'in_reply_to_status_id_str', 'in_reply_to_user_id',
-       'in_reply_to_user_id_str', 'in_reply_to_screen_name', 'user', 'geo',
-       'coordinates', 'place', 'contributors', 'retweeted_status',
-       'is_quote_status', 'retweet_count', 'favorite_count', 'favorited',
-       'retweeted', 'lang'],
-      dtype='object')
+Index(['created_at', 'id', 'id_str', 'text', 'truncated', 'entities',  
+       'metadata', 'source', 'in_reply_to_status_id',  
+       'in_reply_to_status_id_str', 'in_reply_to_user_id',  
+       'in_reply_to_user_id_str', 'in_reply_to_screen_name', 'user', 'geo',  
+       'coordinates', 'place', 'contributors', 'retweeted_status',  
+       'is_quote_status', 'retweet_count', 'favorite_count', 'favorited',  
+       'retweeted', 'lang'],  
+      dtype='object')  
 https://towardsdatascience.com/how-to-access-twitters-api-using-tweepy-5a13a206683b
 https://www.earthdatascience.org/courses/use-data-open-source-python/intro-to-apis/twitter-data-in-python/  
 To Keep or Remove Retweets  
