@@ -9,4 +9,6 @@ v 1.0
 * Results will be visualized with graphs
   
 ## Non-functional requirements
-– Specify the glossary of important terms, with proper definitions.
+* Approximate query duration will be shown to the user as information
+
+### Glossary of Terms
