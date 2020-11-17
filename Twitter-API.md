@@ -28,12 +28,10 @@ Index(['created_at', 'id', 'id_str', 'text', 'truncated', 'entities',
        'retweeted', 'lang'],
       dtype='object')
 https://towardsdatascience.com/how-to-access-twitters-api-using-tweepy-5a13a206683b
-https://www.earthdatascience.org/courses/use-data-open-source-python/intro-to-apis/twitter-data-in-python/
-To Keep or Remove Retweets
-A retweet is when someone shares someone else’s tweet. It is similar to sharing in Facebook. Sometimes you may want to remove retweets as they contain duplicate content that might skew your analysis if you are only looking at word frequency. Other times, you may want to keep retweets.
-
-Below you ignore all retweets by adding -filter:retweets to your query. The Twitter API documentation has information on other ways to customize your queries.
-
+https://www.earthdatascience.org/courses/use-data-open-source-python/intro-to-apis/twitter-data-in-python/  
+To Keep or Remove Retweets  
+A retweet is when someone shares someone else’s tweet. It is similar to sharing in Facebook. Sometimes you may want to remove retweets as they contain duplicate content that might skew your analysis if you are only looking at word frequency. Other times, you may want to keep retweets.  
+Below you ignore all retweets by adding -filter:retweets to your query. The Twitter API documentation has information on other ways to customize your queries.  
 new_search = search_words + " -filter:retweets"
 new_search
 '#wildfires -filter:retweets'
