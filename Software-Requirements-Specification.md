@@ -12,3 +12,7 @@ v 1.0
 * Approximate query duration will be shown to the user as information
 
 ### Glossary of Terms
+
+##Scenarios
+1. The application should be able to query info about whatever is searched.
+2. The application should have a login page for users
