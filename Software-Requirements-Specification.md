@@ -1,9 +1,12 @@
 v 1.0
 ## Functional requirements
-Notes to self:  
-Getting rid of useless information if possible  
-History of searches will be logged  
-There will be accounts in the application  
-Filtering options like with or without retweets  
+* User should be able to fetch info by searching keywords and adding filters (by language, w/wo retweets)
+* Redundant information about selected keywords should be cleaned
+* History of searches should be logged for each user
+* There will be user accounts for logging in to the application
+* Social network analysis will be applied to queried data
+* Sentiment analysis will be applied to queried data
+* Results will be visualized with graphs
+  
 ## Non-functional requirements
 – Specify the glossary of important terms, with proper definitions.
