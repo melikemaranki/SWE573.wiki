@@ -8,6 +8,7 @@ they may perform.
 
 
 <details>
+1. https://www.youtube.com/watch?v=zid-MVo7M-E
 Objective: Develop software designs of various perspective for the product
 It is time to work on the how part of our project. This involves design. For this purpose
 you will prepare the following design documents:
