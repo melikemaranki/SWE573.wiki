@@ -5,7 +5,7 @@ they may perform.
 2. Class Diagram – that identifies the classes and the relationships among them.
 
 3. Sequence Diagrams – that specify all key use cases using the classes that you designed.
-![Sequence Diagram](https://github.com/melikemaranki/SWE573/blob/main/images/Sequence_Diagram_1.png)<!-- .element height="50%" width="50%" -->
+![Sequence Diagram](https://github.com/melikemaranki/SWE573/blob/main/images/Sequence_Diagram_1.png)<!-- .element height="70%" width="70%" -->
 
 <details>
 1. https://www.youtube.com/watch?v=zid-MVo7M-E
