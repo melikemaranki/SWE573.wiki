@@ -1,7 +1,7 @@
 
 1. Use Case Diagram – that shows the interaction between users and the functionality
 they may perform.
-![Use Case Diagram](https://github.com/melikemaranki/SWE573/blob/main/images/use_case_1.png)
+![Use Case Diagram](https://github.com/melikemaranki/SWE573/blob/main/images/use_case_1.png)<!-- .element height="50%" width="50%" -->
 2. Class Diagram – that identifies the classes and the relationships among them.
 
 3. Sequence Diagrams – that specify all key use cases using the classes that you designed.
