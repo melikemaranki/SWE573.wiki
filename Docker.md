@@ -1,1 +1,1 @@
--info about docker
+Docker will be used for portability of the web application. It will be possible to deploy the image to somewhere else.
