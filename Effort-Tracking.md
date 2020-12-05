@@ -13,3 +13,4 @@ Weekly effort in terms of Task, Duration and Type of Work will be shared on this
 5|Finalizing the project plan|0 hour 45 min|Planning|
 5|Use Case, Class, Sequence Diagrams|1 hour 0 min|Software Design|
 6|Study Docker|0 hour 20 min|Learning/Preparation|
+6|Study Django|start 21.54|Learning/Preparation|
