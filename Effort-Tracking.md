@@ -12,4 +12,4 @@ Weekly effort in terms of Task, Duration and Type of Work will be shared on this
 4|Finalizing requirements specification|1 hour 30 min|Requirements
 5|Finalizing the project plan|0 hour 45 min|Planning|
 5|Use Case, Class, Sequence Diagrams|1 hour 0 min|Software Design|
-6|Study Docker|0 hour 16 min|Learning/Preparation|
+6|Study Docker|0 hour 20 min|Learning/Preparation|
