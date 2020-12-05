@@ -1,3 +1,24 @@
+To list commands write to the terminal:
+django-admin
+Type 'django-admin help <subcommand>' for help on a specific subcommand.
+django-admin startproject [project_name]
+
+running the server  
+python manage.py runserver  
+
+Your server starts running at your local host. Paste the link below to the browser to see it.
+http://127.0.0.1:8000/  
+If you write admin after this address you will see the admin login page.  
+
+Starting an app  
+python manage.py startapp [app_name]
+Add your app to installed apps in settings.py  
+e.g. 'app_name.apps.App_nameConfig'  
+Open views.py in your app and create a register 
+I will use the package below to create a user registration form.   
+from django.contrib.auth.forms import UserCreationForm  
+
+
 Notes about virtual environments (for Ubuntu 18.04 operating system):  
 I will create an isolated environment for learning Django.  
 Ref: https://www.youtube.com/watch?v=N5vscPTWKOk  
