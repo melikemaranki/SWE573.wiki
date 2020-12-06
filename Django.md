@@ -1,7 +1,7 @@
-To list commands write to the terminal:
-django-admin
-Type 'django-admin help <subcommand>' for help on a specific subcommand.
-django-admin startproject [project_name]
+To list commands write to the terminal:  
+django-admin  
+Type 'django-admin help <subcommand>' for help on a specific subcommand.  
+django-admin startproject [project_name]  
 
 running the server  
 python manage.py runserver  
