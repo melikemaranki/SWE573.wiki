@@ -23,8 +23,7 @@ I will use the package below to create a user registration form.
 from django.contrib.auth.forms import UserCreationForm  
 
 
-Notes about virtual environments (for Ubuntu 18.04 operating system): 
-<details> 
+Notes about virtual environments (for Ubuntu 18.04 operating system):  
 I will create an isolated environment for learning Django.  
 Ref: https://www.youtube.com/watch?v=N5vscPTWKOk  
 -install virtualenv package from the terminal  
@@ -47,4 +46,3 @@ deactivate
 rm -rf [environment_name]/  
 -to specify specific version of python    
 virtualenv -p usr/bin/python3.6 [environment_name]  
-</details>
