@@ -6,9 +6,9 @@ django-admin startproject [project_name]
 running the server  
 python manage.py runserver  
 
-getting ready for database
-python manage.py makemigrations
-pythob manage.py migrate //creates auth_user table for example
+getting ready for database  
+python manage.py makemigrations  
+pythob manage.py migrate //creates auth_user table for example  
 
 Your server starts running at your local host. Paste the link below to the browser to see it.
 http://127.0.0.1:8000/  
