@@ -3,21 +3,21 @@ django-admin
 Type 'django-admin help <subcommand>' for help on a specific subcommand.  
 django-admin startproject [project_name]  
 
-running the server  
+**running the server**   
 python manage.py runserver  
 
-getting ready for database  
+**getting ready for database**   
 python manage.py makemigrations  
-pythob manage.py migrate //creates auth_user table for example  
+pythob manage.py migrate (this command creates **auth_user** table for example)  
 
-Your server starts running at your local host. Paste the link below to the browser to see it.
+Your server starts running at your local host. Paste the link below to the browser to see it.  
 http://127.0.0.1:8000/  
-If you write admin after this address you will see the admin login page.  
+If you write **admin** after this address you will see the **admin login page**.  
 
-Starting an app  
-python manage.py startapp [app_name]
-Add your app to installed apps in settings.py  
-e.g. 'app_name.apps.App_nameConfig'  
+**starting an app**   
+1. python manage.py startapp [app_name]
+1. Add your app to installed apps in settings.py    
+1. e.g. 'app_name.apps.App_nameConfig'  
 Open views.py in your app and create a register 
 I will use the package below to create a user registration form.   
 from django.contrib.auth.forms import UserCreationForm  
@@ -35,7 +35,7 @@ source [environment_name]/bin/activate
 in the prompt you will see at the top in parantheses -> (enviroment_name)
 --which pip  
 --which python  
-installing packages as usual
+installing packages to the virtual environment  
 pip install numpy  
 seeing the packages installed  
 pip list 
