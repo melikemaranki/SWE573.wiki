@@ -16,4 +16,4 @@ Weekly effort in terms of Task, Duration and Type of Work will be shared on this
 6|Study Django & build Signup, Login, Logout Pages|5 hour 30 min|Implementation|
 6|Co-occurence Analysis Test with Data|1 hour 45 min|Preparation|
 7|Keyword Search, Barchart, Wordcloud Implementation|7 hours 0 min|Implementation|
-8|Twitter API data exploration|1 hour O min|Research|
+8|Twitter API data exploration|1 hour 0 min|Research|
