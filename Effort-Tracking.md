@@ -17,3 +17,4 @@ Weekly effort in terms of Task, Duration and Type of Work will be shared on this
 6|Co-occurence Analysis Test with Data|1 hour 45 min|Preparation|
 7|Keyword Search, Barchart, Wordcloud Implementation|7 hours 0 min|Implementation|
 8|Twitter API data exploration|1 hour 0 min|Research|
+8|Heroku Deployment|2 hour 0 min|Deployment|
