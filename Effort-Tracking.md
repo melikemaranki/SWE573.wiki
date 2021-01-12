@@ -20,3 +20,4 @@ Weekly effort in terms of Task, Duration and Type of Work will be shared on this
 8|Heroku Deployment|2 hour 0 min|Deployment|
 9|Database Configuration|4 hour 0 min|Database|
 9|Postgresql Migration and deployment issues|4 hour 0 min|Deployment|
+10|Learning asynchronous coding|1 hour 0 min|Deployment|
