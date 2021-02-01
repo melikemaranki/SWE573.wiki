@@ -6,5 +6,5 @@
 *   Research
     1. [What is Git?](https://github.com/melikemaranki/SWE573/wiki/What-is-Git%3F)
     1. [Twitter API](https://github.com/melikemaranki/SWE573/wiki/Twitter-API)
-    1. [Docker](https://github.com/melikemaranki/SWE573/wiki/Docker)
+    1. [Heroku](https://github.com/melikemaranki/SWE573/wiki/Heroku)
     1. [Django](https://github.com/melikemaranki/SWE573/wiki/Django)
