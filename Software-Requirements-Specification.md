@@ -172,20 +172,6 @@ NREQ-10: Database configurations should be sufficient for supplying user demand�
 
 6Appendix A: Glossary  
 
-#   
-
-#   
-
-#   
-
-#   
-
-#   
-
-#   
-
-#   
-
 REQ: ​ Functional Requirement identifier prefix  
 
 NREQ: ​ Nonfunctional Requirement identifier prefix  
