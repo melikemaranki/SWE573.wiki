@@ -1,8 +1,8 @@
-1\. Software Requirements Specification  
+**1\. Software Requirements Specification  **
 
-1.1 Introduction  
+**1.1 Introduction  **
 
-1.1.1 Purpose  
+**1.1.1 Purpose  **
 
 This is the version 1.1 of Software Requirements Specification (​ hereinafter referred to as "SRS").  
 
@@ -14,7 +14,7 @@ public Tweets and aggregates the data to form graphical summaries of data which 
 
 evaluate and understand past events.  
 
-1.1.2 Intended Audience and Reading Suggestions  
+**1.1.2 Intended Audience and Reading Suggestions  **
 
 This SRS document is intended for users, testers and developers of the product. Rest of this SRS  
 
@@ -26,7 +26,7 @@ Terms. To understand the system's dynamics System Manual and User Manual section
 
 report can be referred.  
 
-1.1.3 Product Scope  
+**1.1.3 Product Scope  **
 
 Product is a twitter data analysis application which makes collection and aggregation of data easier for  
 
@@ -34,7 +34,7 @@ end users who may not have the necessary technical knowledge or for users who wa
 
 task to earn time.  
 
-31.2 System requirements  
+**31.2 System requirements  **
 
 The functional requirements for the product by system features (SF) are explained in the following  
 
@@ -42,7 +42,7 @@ sections. Functional requirements' identifiers start with "REQ" prefix followed 
 
 number (e.g. REQ-1.1. for the first requirement of the system feature 1).  
 
-1.2.1 SF1 - Account Management Module  
+**1.2.1 SF1 - Account Management Module  **
 
 Account management module consists of registration, login and logout features.  
 
@@ -60,7 +60,7 @@ REQ-1.3:​ The user shall be able to log out from the system.  
 
 REQ-1.4: The number of accounts shall not be more than 100.  
 
-1.2.2 SF2 - Data Collection Module  
+**1.2.2 SF2 - Data Collection Module  **
 
 Data Collection Module consists of taking user input from the web application and fetching  
 
@@ -76,7 +76,7 @@ REQ-2.3:​ History of searches should be logged for each user in the form of da
 
 queried words.  
 
-1.2.3 SF3 - Data Cleaning Module  
+**1.2.3 SF3 - Data Cleaning Module  **
 
 Data cleaning module takes care of cleaning redundant information such as stopwords,  
 
@@ -96,7 +96,7 @@ REQ-3.4:​ Fetched data shall be lemmatized.  
 
 REQ-3.5:​ Fetched data shall be cleaned from stopwords.  
 
-41.2.4 SF4 - Data Selection Module  
+**41.2.4 SF4 - Data Selection Module  **
 
 Data Selection Module allows the user to select the data queried by the user and collected and  
 
@@ -110,7 +110,7 @@ REQ-4.2: ​ The user shall be able to see analysis by selecting the historical 
 
 REQ-4.3: Pre-collected data shall be available to every user in the data selection module.  
 
-1.2.5 SF5 - Data Analysis Module  
+**1.2.5 SF5 - Data Analysis Module  **
 
 Data Analysis module aggregates and visualizes the data.  
 
@@ -124,17 +124,17 @@ REQ-5.2:​ Bigrams shall be collected from the data and the bigram results shal
 
 visualized using a network graph.  
 
-51.3 Nonfunctional Requirements  
+**51.3 Nonfunctional Requirements  **
 
 Nonfunctional requirements' identifiers start with "NREQ" prefix.  
 
-1.3.1 Safety Requirements  
+**1.3.1 Safety Requirements  **
 
 NREQ-1: The system should be able to protect itself and its users from SQL injection attacks.  
 
 NREQ -2: The system should be able to protect itself from CSRF exploit (Cross-site request forgery).  
 
-1.3.2 Security Requirements  
+**1.3.2 Security Requirements  **
 
 NREQ-3: Passwords should be hashed in the database for security.  
 
@@ -146,7 +146,7 @@ NREQ-5: The users shall not be able to retrieve the tweets used in data analysis
 
 privacy policy for protecting its users​ .  
 
-1.3.3 Software Quality Attributes  
+**1.3.3 Software Quality Attributes  **
 
 Reliability  
 
@@ -166,11 +166,11 @@ Usability  
 
 NREQ-9: The system should be easy to use.  
 
-1.3.4 Other Requirements  
+**1.3.4 Other Requirements  **
 
 NREQ-10: Database configurations should be sufficient for supplying user demand​ s.  
 
-6Appendix A: Glossary  
+**6Appendix A: Glossary  **
 
 REQ: ​ Functional Requirement identifier prefix  
 
